@@ -37,3 +37,6 @@ From the usage scenarios, we have identified a need for a data storage and acces
 
 Based on these goals, Figure 1 depicts the general architecture of an FDP. In this architecture, the FDP exposes its functionality to the users through an application programming interface (API) and a graphical user interface (GUI). The former is intended for software clients while the later for human clients. The figure also depicts four internal components, each one responsible for one of the four main behaviours expected from an FDP, namely, (i) provisioning of metadata information, (ii) access to the offered datasets, (iii) metrics gathering of metadata and data access and usage and, (iv) access control when the dataset's license imposes restrictions.
 
+![FDP General architecture based on the application's goals](https://github.com/DTL-FAIRData/FAIRDataPoint/blob/wiki/FDP_GeneralArchitecture.png)  
+Fig. 1 - FDP General architecture based on the application's goals
+
