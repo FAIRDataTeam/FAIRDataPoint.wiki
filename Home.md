@@ -1,4 +1,4 @@
-Welcome to the FAIRDataPoint wiki!
+# Welcome to the FAIRDataPoint wiki!
 
 ### Summary 
 `FAIRDataPoint` is a REST api for creating, storing and servering `FAIR metadata`. The metadata contents are in this api are generated `semi-automatically` according to the [FAIR Data Point software specification](https://dtl-fair.atlassian.net/wiki/display/FDP/FAIR+Data+Point+software+specification) document. In the current version of api we support `GET, POST and PATCH` requests.
