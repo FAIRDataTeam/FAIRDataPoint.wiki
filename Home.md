@@ -27,3 +27,9 @@ In the current implementation the `REPOSITORY` layer metadata is automatically c
 | Dataset | Yes | Yes <br/>([Example request body](https://github.com/DTL-FAIRData/FAIRDataPoint/blob/develop/src/main/resources/nl/dtls/fairdatapoint/utils/gda-lumc.ttl)) | No |
 | Distribution | Yes | Yes <br/>([Example request body](https://github.com/DTL-FAIRData/FAIRDataPoint/blob/develop/src/main/resources/nl/dtls/fairdatapoint/utils/gda-lumc-sparql.ttl)) | No |
 
+#### Developers
+* Rajaram Kaliyaperumal (rr.kaliyaperumal@gmail.com)
+* Kees Burger (kees.burger@dtls.nl) 
+
+#### License
+The MIT License [Link](https://opensource.org/licenses/MIT)
