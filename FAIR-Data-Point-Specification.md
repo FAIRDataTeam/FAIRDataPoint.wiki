@@ -88,7 +88,35 @@ The FAIR Data Point's metadata layered approach is composed of five layers, name
 
 The FAIR Data Point metadata contains information about the FDP itself and its governing authority. The FAIR Data Point metadata content is based on the [RE3Data Schema](http://www.re3data.org/schema).
 
-> TODO: Include metadata content table
+FDP metadata content table 
+
+|Ontology | Term name | Required/Optional | Description|
+| :---: | :---: | :---: | :---: |
+DC terms | dct:title | `Required` | Name of the repository with the language tag
+| | dct:hasVersion | `Required` | Version of the repository
+| | dct:description | Optional | Description of the repository with  the language tag
+| | dct:publisher | `Required` | r3d:providedBy - Organisation(s) responsible for the repository
+| | dct:language | Optional | 
+| | dct:license | Optional | 
+| | dct:alternative | Optional | Alternative name(s) for the repository with the language tag
+| | dct:conformsTo | Optional | The specification of the repository metadata schema (MINIM)
+| | dct:rights | Optional |  
+|FDP ontology | fdp:metadataIdentifier | `Required` | Identifier of the metadata entry. Define new sub property ‘metadataID’ for dct:identifier 
+| | fdp:metadataIssued | `Required` | Created date of the metadata entry
+| | fdp:metadataModified | `Required` | Last modified date of the metadata entry
+| RDF Schema | rdfs:label | Optional | Name of the repository with the language tag 
+| RE3Data | r3d:institution | Optional | 
+| | r3d:repositoryContact | Optional | Contact information for the (person, organisation, etc)  repository
+| | r3d:repositoryType | Optional | Type of the FDP from a controlled vocabulary. E.g., disciplinary, governamental, institutional, multidisciplinary, project-related, commercial, etc.
+| | r3d:startDate | Optional | Release date of the FDP.
+| | r3d:repositoryLanguage | Optional | The user interface language of the repository.
+| | r3d:api | Optional | Wrapper for APIType (FAIR, OAI-PMH, etc), URL, documentation 
+| | r3d:certificate | Optional | The certificate, seal or standard the repository complies with.
+| | r3d:dataCatalog | `Required` | 
+| | r3d:country | Optional |  
+| | r3d:repositoryIdentifier | `Required` | Identifier of the repository.
+
+
 
 An example of FDP metadata
 
