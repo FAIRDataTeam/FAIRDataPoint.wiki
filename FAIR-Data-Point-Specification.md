@@ -292,7 +292,26 @@ An example of dataset metadata.
 
 ## Distribution metadata layer
 
-> TODO: Include metadata content table
+|Ontology | Term name | Required/Optional | Description|
+| :---: | :---: | :---: | :---: |
+DC terms | dct:title | `Required` | Name of the data distribution with the language tag
+| | dct:conformsTo | Optional | The specification of the distribution metadata schema (MINIM)
+| | dct:license | `Required` | 
+| | dct:hasVersion | `Required` | Version of the distribution
+| | dct:issued | Optional | Created date of the distribution entry
+| | dct:modified | Optional | Last modified date of the distribution entry
+| | dct:rights | Optional |  
+| | dct:description | Optional | Description of the description with the language tag
+FDP ontology | fdp:metadataIdentifier | `Required` | 
+| | fdp:metadataIssued | `Required` | Created date of the metadata entry
+| | fdp:metadataModified | `Required` | Last modified date of the metadata entry
+RDF Schema | rdfs:label | Optional | Name of the data distribution with the language tag
+DCAT | dcat:accessURL (or) dcat:downloadURL | `Required` | 
+| | dcat:mediaType | `Required` | (Only for dcat:downloadURL) 
+| | dcat:format | Optional | 
+| | dcat:byteSize | Optional | 
+ 
+
 
 An example of distribution metadata.
 
