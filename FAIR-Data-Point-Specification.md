@@ -127,6 +127,7 @@ DC terms | dct:title | `Required` | Name of the repository with the language tag
 
 An example of FDP metadata
 
+```ttl
     @prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
     @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
     @prefix dcat: <http://www.w3.org/ns/dcat#> .
@@ -163,6 +164,7 @@ An example of FDP metadata
  
     <http://dtls.nl> a foaf:Organization;
     	foaf:name "DTLS"@en.
+```
 
 ## Catalog, Dataset and Distribution metadata layers
 
@@ -199,6 +201,7 @@ DCAT | dcat:dataset | `Required` |
 
 An example of catalog metadata.
 
+```ttl
     @prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
     @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
     @prefix dcat: <http://www.w3.org/ns/dcat#> .
@@ -228,6 +231,7 @@ An example of catalog metadata.
     
     <http://dev-vm.fair-dtls.surf-hosted.nl:8082/fdp/comparativeGenomics-metadataID> a <http://edamontology.org/data_0842>;
     	dct:identifier "comparativeGenomics-metadataID".
+```
 
 ## Dataset metadata layer
 
@@ -256,6 +260,7 @@ DCAT | dcat:distribution | `Required` |
 
 An example of dataset metadata.
 
+```ttl
     @prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
     @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
     @prefix dcat: <http://www.w3.org/ns/dcat#> .
@@ -289,7 +294,7 @@ An example of dataset metadata.
      
     <http://dev-vm.fair-dtls.surf-hosted.nl:8082/fdp/comparativeGenomics/goNlSvR5-metadataID> a <http://edamontology.org/data_0842>;
     	dct:identifier "goNlSvR5-metadataID".
-
+```
 ## Distribution metadata layer
 
 |Ontology | Term name | Required/Optional | Description|
@@ -314,7 +319,7 @@ DCAT | dcat:accessURL (or) dcat:downloadURL | `Required` |
 
 
 An example of distribution metadata.
-
+```ttl
     @prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
     @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
     @prefix dcat: <http://www.w3.org/ns/dcat#> .
@@ -343,7 +348,7 @@ An example of distribution metadata.
      
     <http://dev-vm.fair-dtls.surf-hosted.nl:8082/fdp/comparativeGenomics/goNlSvR5/html-metadataID> a <http://edamontology.org/data_0842>;
     	dct:identifier "html-metadataID".
-
+```
 ## Data record metadata layer
 
 > TODO: Include metadata content table and explanation.
