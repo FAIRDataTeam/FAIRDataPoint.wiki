@@ -231,7 +231,28 @@ An example of catalog metadata.
 
 ## Dataset metadata layer
 
-> TODO: Include metadata content table
+|Ontology | Term name | Required/Optional | Description|
+| :---: | :---: | :---: | :---: |
+DC terms | dct:title | `Required` | Name of the dataset with the language tag 
+| | dct:publisher | `Required` | Organisation(s)  or Persons(s) responsible for the dataset
+| | dct:hasVersion | `Required` | Version of the dataset 
+| | dct:description | Optional | Description of the dataset with the language tag
+| | dct:conformsTo | Optional | The specification of the dataset metadata schema (MINIM)
+| | dct:issued | Optional | Created date of the dataset entry
+| | dct:modified | Optional | Last modified date of the dataset entry 
+| | dct:language | Optional |   
+| | dct:license | Optional |  
+| | dct:rights | Optional |  
+FDP ontology | fdp:metadataIdentifier | `Required` | 
+| | fdp:metadataIssued | `Required`| Created date of the metadata entry
+| | fdp:metadataModified | `Required` | Last modified date of the metadata entry
+RDF Schema | rdfs:label | Optional | Name of the dataset with the language tag
+DCAT | dcat:distribution | `Required` | 
+| | dcat:theme | `Required` | 
+| | dcat:contactPoint | Optional | 
+| | dcat:keyword | Optional | Keyword(s) related to the dataset with the language tag 
+| | dcat:landingPage | Optional | Home page of the dataset
+
 
 An example of dataset metadata.
 
