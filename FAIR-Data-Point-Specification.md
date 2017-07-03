@@ -173,7 +173,29 @@ For the representation of the catalog of datasets, each one of the offered datas
 
 ## Catalog metadata layer
 
-> TODO: Include metadata content table
+Catalog metadata content table 
+
+|Ontology | Term name | Required/Optional | Description|
+| :---: | :---: | :---: | :---: |
+DC terms | dct:title | `Required` | Name of the catalog with the language tag
+| | dct:hasVersion | `Required` | Version of the catalog
+| | dct:publisher | `Required` | Organisation(s)  or Persons(s) responsible for the catalog
+| | dct:description | Optional | Description of the catalog with the language tag
+| | dct:language | Optional | 
+| | dct:license | Optional | 
+| | dct:issued | Optional | Created date of the catalog entry
+| | dct:modified | Optional | Last modified date of the catalog entry
+| | dct:conformsTo | Optional | The specification of the catalog metadata schema (MINIM)
+| | dct:rights | Optional | 
+FDP ontology | fdp:metadataIdentifier | `Required` | 
+| | fdp:metadataIssued | `Required` | Created date of the metadata entry
+| | fdp:metadataModified | `Required` | Last modified date of the metadata entry
+RDF Schema | rdfs:label | Optional | Name of the catalog with the language tag
+FOAF | foaf:homepage | Optional |  
+DCAT | dcat:dataset | `Required` | 
+| | dcat:themeTaxonomy | `Required` | 
+ 
+
 
 An example of catalog metadata.
 
