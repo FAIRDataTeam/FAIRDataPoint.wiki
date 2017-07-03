@@ -354,7 +354,7 @@ An example of distribution metadata.
 > TODO: Include metadata content table and explanation.
 
 An example of data record metadata
-
+```ttl
 @prefix fdp: <http://rdf.biosemantics.org/ontologies/fdp-o#> .
 @prefix dct: <http://purl.org/dc/terms/> .
 @prefix lang: <http://id.loc.gov/vocabulary/iso639-1/> .
@@ -375,6 +375,7 @@ An example of data record metadata
 
 <http://dev-vm.fair-dtls.surf-hosted.nl:8082/fdp/dataRecord-metadataID> a <http://purl.org/spar/datacite/ResourceIdentifier> ;
 	dct:identifier "dataRecord-metadataID" .
+```
 
 # External Interfaces
 
