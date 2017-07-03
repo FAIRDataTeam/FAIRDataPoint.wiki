@@ -56,11 +56,11 @@ Fig. 1 - FDP General architecture based on the application's goals
 
 The FDP has initially two usage purposes: _(i)_ to be used as a stand-alone web application, where data owners give access to their datasets in a FAIR manner and, _(ii)_ to be integrated in larger data interoperability systems, such as the FAIRport, providing the dataset accessibility functionality for such systems. Figure 2 depicts an FDP as a stand-alone application deployed in a web server, exposing to the Web its API and GUI. Figure 3 depicts a set of FDPs integrated as components in a Data FAIRport platform. In this case, each FDP gives access to the datasets published by a given data owner. Figure 4 depicts FDP's components being integrated into existing data repository solutions extending their features to include the provisioning of metadata and data in a FAIR way.
 
-<img src="https://github.com/DTL-FAIRData/FAIRDataPoint/blob/wiki/FDP_standalone.jpeg" height="500">
+<img align="center" src="https://github.com/DTL-FAIRData/FAIRDataPoint/blob/wiki/FDP_standalone.jpeg" height="500">
 
-Fig. 2 - FDP as a stand-alone Web application
+Fig. 2 - FDP as a stand-alone Web application </div>
 
-<img src="https://github.com/DTL-FAIRData/FAIRDataPoint/blob/wiki/FDP_appcomponent.jpeg" height="250">
+<img align="center" src="https://github.com/DTL-FAIRData/FAIRDataPoint/blob/wiki/FDP_appcomponent.jpeg" height="250">
 
 Fig. 3 - FDP as an application component
 
