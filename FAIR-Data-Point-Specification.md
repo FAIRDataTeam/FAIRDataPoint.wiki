@@ -351,7 +351,24 @@ An example of distribution metadata.
 ```
 ## Data record metadata layer
 
-> TODO: Include metadata content table and explanation.
+
+|Ontology | Term name | Required/Optional | Description|
+| :---: | :---: | :---: | :---: |
+DC terms | dct:title | `Required` | Name of the datarecord with the language tag
+| | dct:conformsTo | Optional | The specification of the datarecord metadata schema (MINIM)
+| | dct:license | `Required` |
+| | dct:hasVersion | `Required` | Version of the datarecord
+| | dct:issued | Optional | Created date of the rml mappings
+| | dct:modified | Optional | Last modified date of the rml mappings
+| | dct:rights | Optional |
+| | dct:description | Optional | Description of the description with the language tag
+FDP ontology | fdp:metadataIdentifier | `Required` |
+| | fdp:metadataIssued | `Required` | Created date of the metadata entry
+| | fdp:metadataModified | `Required` | Last modified date of the metadata entry
+| | fdp:rmlMapping | `Required` | Link to the generic rml mapping
+| | fdp:rmlInputSource | Optional | Distribution used to generate RDF
+RDF Schema | rdfs:label | Optional | Name of the data datarecord with the language tag
+
 
 An example of data record metadata
 ```ttl
