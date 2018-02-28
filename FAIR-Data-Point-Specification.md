@@ -423,9 +423,9 @@ dct:isPartOf <http://biosemantics.humgen.nl/groupAuthorization>.
 The figure below illustrate the Access rights rdf model  
 
 <p align="center"> 
-     <img src="https://raw.githubusercontent.com/DTL-FAIRData/FAIRDataPoint/wiki/FDP_access_control_dcterms_based.svg">
+     <img src="https://github.com/DTL-FAIRData/FAIRDataPoint/blob/wiki/FDP_access_control_dcterms_based.svg">
 </p> 
-<p align="center"> Fig. 6 - Access rights model</p>
+<p align="center"> Fig. 4 - Access rights model</p>
 
 # External Interfaces
 
