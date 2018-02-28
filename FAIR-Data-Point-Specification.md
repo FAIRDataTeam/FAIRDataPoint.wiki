@@ -401,7 +401,7 @@ An example of data record metadata
 ## Access rights rdf model
 In the current implementation we use [WebAccessControl Vocabulary](https://www.w3.org/wiki/WebAccessControl/Vocabulary) to describe the access restriction of a resource. In the current of the FDP we are using this model to describe the access restriction of metadata, in future we would like to extend this model to describe the access restriction of `dcat:downloadUrl` and `dcat:accessUrl` of the dataset.    
 
-An example of distribution metadata.
+An example of access rights.
 ```ttl
     @prefix dcat: <http://www.w3.org/ns/dcat#> .
     @prefix dct: <http://purl.org/dc/terms/> .
@@ -420,6 +420,12 @@ dct:isPartOf <http://biosemantics.humgen.nl/groupAuthorization>.
         acl:agent <http://orcid.org/0000-0002-1215-167X>.
  
 ```
+The figure below illustrate the Access rights rdf model  
+
+<p align="center"> 
+     <img src="https://raw.githubusercontent.com/DTL-FAIRData/FAIRDataPoint/wiki/FDP_access_control_dcterms_based.svg">
+</p> 
+<p align="center"> Fig. 6 - Access rights model</p>
 
 # External Interfaces
 
