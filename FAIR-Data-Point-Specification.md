@@ -398,6 +398,9 @@ An example of data record metadata
 	foaf:name "DTLS"@en.
 ```
 
+## Access rights rdf model
+In the current implementation we use [WebAccessControl Vocabulary](https://www.w3.org/wiki/WebAccessControl/Vocabulary) to describe the access restriction of a resource. In the current of the FDP we are using this model to describe the access restriction of metadata, in future we would like to extend this model to describe the access restriction of `dcat:downloadUrl` and `dcat:accessUrl` of the dataset.    
+
 # External Interfaces
 
 ## Application Programming Interface (API)
