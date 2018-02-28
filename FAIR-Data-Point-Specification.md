@@ -401,6 +401,26 @@ An example of data record metadata
 ## Access rights rdf model
 In the current implementation we use [WebAccessControl Vocabulary](https://www.w3.org/wiki/WebAccessControl/Vocabulary) to describe the access restriction of a resource. In the current of the FDP we are using this model to describe the access restriction of metadata, in future we would like to extend this model to describe the access restriction of `dcat:downloadUrl` and `dcat:accessUrl` of the dataset.    
 
+An example of distribution metadata.
+```ttl
+    @prefix dcat: <http://www.w3.org/ns/dcat#> .
+    @prefix dct: <http://purl.org/dc/terms/> .
+    @prefix acl: <http://www.w3.org/ns/auth/acl#> .
+     
+    <http://dev-vm.fair-dtls.surf-hosted.nl:8082/fdp/comparativeGenomics/goNlSvR5/html> 
+    	a dcat:Distribution ;
+    	dct:accessRights <http://dev-vm.fair-dtls.surf-hosted.nl:8082/fdp/comparativeGenomics/goNlSvR5/html/accessRights> .
+
+<http://dev-vm.fair-dtls.surf-hosted.nl:8082/fdp/comparativeGenomics/goNlSvR5/html/accessRights> a dct:RightsStatement ;
+	dct:description "This resource has access restriction";
+dct:isPartOf <http://biosemantics.humgen.nl/groupAuthorization>.
+
+<http://biosemantics.humgen.nl/groupAuthorization> a acl:Authorization;
+        acl:mode acl:Read;
+        acl:agent <http://orcid.org/0000-0002-1215-167X>.
+ 
+```
+
 # External Interfaces
 
 ## Application Programming Interface (API)
