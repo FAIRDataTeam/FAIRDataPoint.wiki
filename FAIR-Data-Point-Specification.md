@@ -106,7 +106,7 @@ DC terms | dct:title | `Required` | Name of the repository with the language tag
 | | dct:language | Optional | 
 | | dct:license | Optional | 
 | | dct:alternative | Optional | Alternative name(s) for the repository with the language tag
-| | dct:conformsTo | Optional | The specification of the repository metadata schema (MINIM)
+| | dct:conformsTo | Optional | The specification of the repository metadata schema (ShEx)
 | | dct:rights | Optional |  
 |FDP ontology | fdp:metadataIdentifier | `Required` | Identifier of the metadata entry. Define new sub property ‘metadataID’ for dct:identifier 
 | | fdp:metadataIssued | `Required` | Created date of the metadata entry
@@ -187,7 +187,7 @@ DC terms | dct:title | `Required` | Name of the catalog with the language tag
 | | dct:license | Optional | 
 | | dct:issued | Optional | Created date of the catalog entry
 | | dct:modified | Optional | Last modified date of the catalog entry
-| | dct:conformsTo | Optional | The specification of the catalog metadata schema (MINIM)
+| | dct:conformsTo | Optional | The specification of the catalog metadata schema (ShEx)
 | | dct:rights | Optional | 
 FDP ontology | fdp:metadataIdentifier | `Required` | 
 | | fdp:metadataIssued | `Required` | Created date of the metadata entry
@@ -241,7 +241,7 @@ DC terms | dct:title | `Required` | Name of the dataset with the language tag
 | | dct:publisher | `Required` | Organisation(s)  or Persons(s) responsible for the dataset
 | | dct:hasVersion | `Required` | Version of the dataset 
 | | dct:description | Optional | Description of the dataset with the language tag
-| | dct:conformsTo | Optional | The specification of the dataset metadata schema (MINIM)
+| | dct:conformsTo | Optional | The specification of the dataset metadata schema (ShEx)
 | | dct:issued | Optional | Created date of the dataset entry
 | | dct:modified | Optional | Last modified date of the dataset entry 
 | | dct:language | Optional |   
@@ -300,7 +300,7 @@ An example of dataset metadata.
 |Ontology | Term name | Required/Optional | Description|
 | :---: | :---: | :---: | :---: |
 DC terms | dct:title | `Required` | Name of the data distribution with the language tag
-| | dct:conformsTo | Optional | The specification of the distribution metadata schema (MINIM)
+| | dct:conformsTo | Optional | The specification of the distribution metadata schema (ShEx)
 | | dct:license | `Required` | 
 | | dct:hasVersion | `Required` | Version of the distribution
 | | dct:issued | Optional | Created date of the distribution entry
@@ -355,7 +355,7 @@ An example of distribution metadata.
 |Ontology | Term name | Required/Optional | Description|
 | :---: | :---: | :---: | :---: |
 DC terms | dct:title | `Required` | Name of the datarecord with the language tag
-| | dct:conformsTo | Optional | The specification of the datarecord metadata schema (MINIM)
+| | dct:conformsTo | Optional | The specification of the datarecord metadata schema (ShEx)
 | | dct:license | `Required` |
 | | dct:hasVersion | `Required` | Version of the datarecord
 | | dct:issued | Optional | Created date of the rml mappings
