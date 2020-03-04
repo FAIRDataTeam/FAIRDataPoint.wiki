@@ -1,4 +1,4 @@
-The specification moved to a separate repository at [https://github.com/DTL-FAIRData/FAIRDataPoint-Spec/](https://github.com/DTL-FAIRData/FAIRDataPoint-Spec/). This page is considered an archived version.
+This page is deprecated and will not be maintained anymore. The specification moved to a separate repository at [https://github.com/DTL-FAIRData/FAIRDataPoint-Spec/](https://github.com/DTL-FAIRData/FAIRDataPoint-Spec/). This page is considered an archived version.
 
 
 # Introduction
