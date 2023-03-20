@@ -1,6 +1,6 @@
 # Welcome to the FAIR Data Point documentation wiki!
 
-The specification moved to a separate repository at [https://github.com/DTL-FAIRData/FAIRDataPoint-Spec/](https://github.com/DTL-FAIRData/FAIRDataPoint-Spec/). This page is considered an archived version.
+**The specification moved to a separate location at [https://specs.fairdatapoint.org](https://specs.fairdatapoint.org). This page is considered an archived version.**
 
 ## Introduction 
 `FAIRDataPoint` (FDP) is a data repository that provides metadata and data in a FAIR way. FDP uses a REST API for creating, storing and serving `FAIR metadata`. FDP is a software that, from one side, allows data owners to expose datasets in a FAIR manner and, for another side, allows data users to discover information (metadata) about the offered datasets and, if license conditions allow, the actual data can be accessed.
